@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  background: #F2F2F2;
+  font-family: "Poppins";
+}
+
+.agricImage {
+  width: 5em;
+  height: 3em;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.navBar {
+  background: white;
+  padding: 1em;
+}
+.navBar .logo {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+  font-size: 1.2em;
+}
+.navBar .logo span {
+  color: #007AF3;
+}
+.navBar nav {
+  display: none;
+}
+.navBar .container {
+  display: flex;
+  place-content: space-between;
+}
+.navBar .menuIcon {
+  cursor: pointer;
+}
+
+nav {
+  position: fixed;
+  z-index: 999;
+  width: 60%;
+  right: 0;
+  top: 0;
+  background: #20272E;
+  height: 100vh;
+  padding: 1em;
+}
+nav ul.primaryNav {
+  margin-top: 4em;
+}
+nav li {
+  list-style-type: none;
+}
+nav li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 0.5em;
+  font-size: 1.3em;
+  text-align: right;
+}
+nav li a:hover {
+  font-weight: bold;
+}
+
+.menuExit {
+  float: right;
+  margin: 0.5em;
+  cursor: pointer;
+}/*# sourceMappingURL=main.css.map */

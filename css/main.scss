@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    background: #F2F2F2;
+    font-family: 'Poppins';
+}
+
+.agricImage{
+    width: 5em;
+    height: 3em;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.navBar{
+    background: white;
+    padding: 1em;
+    .logo{
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        font-size: 1.2em;
+
+        span{
+            color:#007AF3;
+        }
+    }
+
+    nav{
+        display: none;
+    }
+
+    .container{
+        display: flex;
+        place-content: space-between;
+    }
+
+    .menuIcon{
+        cursor: pointer;
+    }
+}
+
+nav{
+    position: fixed;
+    z-index: 999;
+    width: 60%;
+    right: 0;
+    top: 0;
+    background: #20272E;
+    height: 100vh;
+    padding: 1em;
+
+    ul.primaryNav{
+        margin-top: 4em;
+    }
+
+    li{
+        a{
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: .5em;
+            font-size: 1.3em;
+            text-align: right;
+
+            &:hover{
+                font-weight: bold;
+            }
+        }
+        list-style-type: none;
+    }
+}
+
+.menuExit{
+    float: right;
+    margin: .5em;
+    cursor: pointer;
+}
+
+
